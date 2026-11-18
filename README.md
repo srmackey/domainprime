@@ -2,6 +2,8 @@
 
 Domain Prime organizes your AI projects as a tree: one install gives every project its own rules, its own memory, and a way to reach the others, in every AI client you use, all running on your machine.
 
+See it in motion: a short animated walkthrough [here](https://realscottmackey.com/domainprime).
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/system-dark.svg">
   <img alt="Domain Prime: a tree of projects. Every chair can use Insitu and Context Forge; Envoy carries mail and status up through each nexus." src="docs/system-light.svg" width="760">
