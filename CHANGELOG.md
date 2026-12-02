@@ -2,6 +2,19 @@
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-02
+
+### Added
+
+- A new chair's row answers yes or no on sensitivity. It is asked, never defaulted or taken from the parent, and a blank cell is an error `validate` reports.
+- Tree setup says how materialize keeps ancestor rules out of a chair with its own protocol, and that a host reading the protocol as a folder of rule files shares its budget with the chair's `AGENTS.md`.
+
+### Changed
+
+- A settle pass runs children before the nexus that holds them, and the chair that ran it settles last, so mail a child leaves for its parent is seen in the same pass.
+- The status offer and the desk count stand on their own line after the answer, never in the same sentence as the work.
+- The guarded chair's sitrep carries a ranked board line's exact text when the local record covers it, so the board can match it.
+
 ## [0.1.2] - 2026-11-02
 
 ### Added

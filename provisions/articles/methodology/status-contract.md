@@ -9,7 +9,7 @@ tags:
 - methodology
 - status
 created: '2026-08-17'
-updated: '2026-10-20'
+updated: '2026-11-24'
 ---
 
 # Status contract
@@ -36,7 +36,7 @@ Waiting-on items, pending decisions.
 - **STATUS is state, AGENTS.md is doctrine.** Status never accretes in a constitution. Constitutions change rarely and deliberately.
 - **Every line is closable by this chair.** Forefront, next steps, and open loops hold work this chair can do and can finish. A step another chair has to take is not a next step here, and a finding about another chair is not an open loop here. It leaves as an export under `methodology/envoy-mail` and comes off these books. A spec this chair holds is the board for that work (`methodology/plan-lifecycle`). Forefront may point at it. Do not recopy its slices here. Side work handed here from another chair's spec arrives as mail and is then this chair's. Sequencing on a spec this chair does not hold is not a line here. A duplicate ledger only ever diverges from its home, and the chair holding the copy is the one that cannot close the line.
 - **Nexus-usable Forefront.** One line. The real next move. When a date exists, write it as ISO (`2026-08-08`). Do not turn STATUS into the focus board (`FOCUS.md` is that board).
-- **Desk count.** When `desk/` exists at this chair's root, session start leads with the count of files there. Skip `README.md` and `_archive/`. One number. Omit it at zero. The filenames wait until he asks what is on the desk. The count does not replace Forefront, and it is not a reason to print the rest of STATUS.
+- **Desk count.** When `desk/` exists at this chair's root and the count is not zero, add one line after the answer: the count of files there. Skip `README.md` and `_archive/`. Omit the line at zero. The filenames wait until he asks what is on the desk. The count does not replace Forefront, and it is not a reason to print the rest of STATUS. The line is only the count and, on a first turn, the status offer. It does not share a sentence with the work, and nothing about the session follows it.
 - **Refresh:** making this file true is a settle run. `methodology/settle` holds the operation and says when it fires.
 - **Exit ritual (mandatory):** before leaving a project after meaningful work, settle. Forefront first. The agent finishing the work is the one who knows what's next.
 - **Status routing:** "what's next with X" / "where am I at in Y" → read that chair's `_status/STATUS.md` through the overlay home, or its published sitrep. No constitution load needed for a pure status question. "I want to work on Z" → read that file for the Forefront item, then run the entry ritual and start there. "Where am I at across everything" → on the nexus, compose the pack per `methodology/nexus-board` if that article is loaded; otherwise sweep published sitreps, not checkout paths.

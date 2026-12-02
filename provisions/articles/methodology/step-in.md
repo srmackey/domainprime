@@ -10,7 +10,7 @@ tags:
 - methodology
 - project-boundary
 created: '2026-08-17'
-updated: '2026-10-20'
+updated: '2026-11-24'
 ---
 
 # Step-in
@@ -37,7 +37,7 @@ The constitution says how this chair works. The records say what is already in f
 
 - **Before the work, settle this chair.** You have adopted its lens, so the run is that chair settling its own records, which is what `methodology/settle` means by naming step-in as a trigger. The nexus still never settles a node from outside. What a run covers is whatever settle contracts this chair composes, plus any surface its own constitution names as its state that no contract reaches, such as a pending inbox. Do not hand-walk those surfaces here and do not restate what a contract already says.
 - **Filter to the work in hand.** This is not a full reckoning of the node, and not a report of the node back to itself. You want the subset that bears on what you are about to do: an open loop that contradicts it, a pending letter about it, a next step that already covers it, a decision waiting on the principal that this work would presume. Say what you found in one line before starting. If nothing bears on it, say nothing.
-- **Status is on request.** Do not recite Forefront or the status sections on entry. He gets them when he asks (`methodology/status-contract`; at a nexus, the pack in `methodology/nexus-board`). If this turn has not already offered, one sentence offering to check status is enough. When this chair has a desk and the count is not zero, that sentence leads with the count.
+- **Status is on request.** Do not recite Forefront or the status sections on entry. He gets them when he asks (`methodology/status-contract`; at a nexus, the pack in `methodology/nexus-board`). If this turn has not already offered, one sentence offering to check status is enough. When this chair has a desk and the count is not zero, that sentence leads with the count. It stands after the answer, on its own. It does not share a sentence with the work, and nothing about the session follows it.
 - **A record entry can stop the work.** If what you read means the task should not proceed as asked, name it and wait. That is the same hard stop the charter already requires, reached through the records instead of through the constitution.
 
 The exit ritual closes the other half. What you learn about this chair goes back into the same records the next step-in will read.

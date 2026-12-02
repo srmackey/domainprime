@@ -9,7 +9,7 @@ tags:
 - methodology
 - envoy
 created: '2026-08-25'
-updated: '2026-09-14'
+updated: '2026-11-20'
 ---
 
 # Envoy status (discreet)
@@ -30,9 +30,11 @@ After a real change, and on exit from a sitting that changed it: write the local
 
 - Forefront: one line of substance. No names, quotes, or identifying keywords. No facts that do not belong on the nexus.
 - `repo:` only if it is already on the local file. Do not invent.
-- Where I left off: only what nexus needs to reconcile a ranked board line, at the same grain as Forefront. Prefer one line. Empty is allowed if nothing on the board needs a trail.
+- Where I left off: only what nexus needs to reconcile a ranked board line. Prefer one line. Empty is allowed if nothing on the board needs a trail. When the local record covers a ranked board line, include that line's exact text. A paraphrase does not count.
 - Next steps: empty list.
 - Open loops: empty list.
+
+The Forefront matches a ranked line only when it uses the same words, or one side adds at most four words and the other adds none. Envoy stays exact. Do not teach it synonyms. Settle, which is also check status, writes that trail. The node does not edit the board.
 
 Do not summarize the local Next steps or Open loops into the vault. Omit them.
 

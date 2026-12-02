@@ -13,7 +13,7 @@ Thin front. The rules are `methodology/settle-pass`. Each chair follows `methodo
 
 1. **Argument.** A nexus name, or `all`. If it is missing, ask once.
 2. **Scope.** `map_list` for this chair. Active rows only. `all` is this chair plus every active descendant. A nexus name is that nexus plus its active descendants. Refuse a name this chair does not contain. Skip superseded and parked.
-3. **Order.** The nexus, then its nodes. Step into a child nexus before its nodes.
+3. **Order.** Children before the nexus that contains them. A nested nexus settles after its own children and before its parent. The chair that ran the pass settles last. Siblings stay in roster order.
 4. **Each chair.** Announce the step-in, load that constitution, and run settle. Keep only what the gate could not prove and could not house. Do not ask. Do not start the work. Do not edit the board.
 5. **Sensitive chairs.** Record the address and the count. Leave the lines on that chair.
 6. **Write** `settle-wait.md` on this chair with `write_working`, replacing the whole file. If nothing is left, delete the overlay file. The next search reindexes the gap. Do not leave a stub.

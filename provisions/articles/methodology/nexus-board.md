@@ -9,7 +9,7 @@ tags:
 - nexus
 - board
 created: '2026-08-18'
-updated: '2026-11-02'
+updated: '2026-11-24'
 ---
 
 # Nexus board
@@ -56,7 +56,7 @@ One line each.
 
 The pack is given when he asks. It does not gate the session. It is not a settle of every node.
 
-On the first turn, if he did not ask, do not read the board and do not print the week, the Forefronts, or the inbox count. One sentence offering to check status is the whole readout. When `desk/` exists at this nexus's root and the count is not zero, that sentence leads with the count. A waiting mail note is still one line, and an empty list is silence. Naming a task is not an ask.
+On the first turn, if he did not ask, do not read the board and do not print the week, the Forefronts, or the inbox count. One sentence offering to check status is the whole readout. When `desk/` exists at this nexus's root and the count is not zero, that sentence leads with the count. It stands after the answer, on its own (`methodology/status-contract`). It does not share a sentence with the work, and nothing about the session follows it. A waiting mail note is still one line, and an empty list is silence. Naming a task is not an ask.
 
 Asking is a request for status, the board, or the Forefronts with no chair named, or one of `where am I at across everything`, `what's on the board`, `meta pack`. A named chair stays on `methodology/status-contract`.
 
