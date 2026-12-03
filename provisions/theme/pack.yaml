@@ -1,7 +1,7 @@
 id: domainprime-theme
 name: Domain Prime theme
 kind: theme
-version: 0.1.0
+version: 0.1.1
 articles:
   - id: methodology/vault-drop
     path: provisions/theme/articles/methodology/vault-drop.md

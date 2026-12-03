@@ -7,7 +7,7 @@ tags:
 - methodology
 - settle
 created: '2026-10-08'
-updated: '2026-10-31'
+updated: '2026-11-20'
 ---
 
 # Settle pass
@@ -16,7 +16,9 @@ The principal names a scope. The argument is a nexus, or `all`.
 
 `all` is this chair and every active chair under it. A nexus name is that nexus and every active chair under it. Superseded and parked rows stay out. A name this chair does not contain is refused.
 
-The pass steps into each chair, parent before children, and runs settle there. `methodology/settle` still governs the chair: fix what the gate can prove, leave what it cannot, do not ask in the middle, and do not start the work.
+The pass steps into each chair after the chairs under it, and runs settle there. A nested nexus settles after its own children and before its parent. The chair that ran the pass settles last. Siblings stay in roster order. `methodology/settle` still governs the chair: fix what the gate can prove, leave what it cannot, do not ask in the middle, and do not start the work.
+
+Reason: a child settle may leave mail in the parent inbox, and a finding the child cannot close is held until the pass is in the chair that can close it. Settling the parent first leaves that mail unseen and turns the finding into a letter. The later settle does not rebuild the parent's digest from its children.
 
 ## The report
 
