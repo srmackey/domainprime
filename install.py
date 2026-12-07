@@ -40,8 +40,8 @@ REQUIRED_GLOBAL = (
 )
 ROLE_LISTS = ("core", "on_demand", "skills")
 PINS = (
-    {"name": "insitu", "repo": "https://github.com/srmackey/insitu", "tag": "v0.26.0"},
-    {"name": "envoy", "repo": "https://github.com/srmackey/envoy", "tag": "v0.4.1"},
+    {"name": "insitu", "repo": "https://github.com/srmackey/insitu", "tag": "v0.31.2"},
+    {"name": "envoy", "repo": "https://github.com/srmackey/envoy", "tag": "v0.7.1"},
     {
         "name": "context-forge",
         "repo": "https://github.com/srmackey/context-forge",
@@ -51,7 +51,7 @@ PINS = (
 BRAIN_FORGE = {
     "name": "brain-forge",
     "repo": "https://github.com/srmackey/brain-forge",
-    "tag": "v0.2.9",
+    "tag": "v0.2.12",
 }
 THEME_ARTICLES = (
     "methodology/vault-drop",

@@ -1,7 +1,7 @@
 id: domainprime
 name: Domain Prime
 kind: capability
-version: 0.1.3
+version: 0.1.4
 articles:
   - id: identity/domainprime
     path: provisions/articles/identity/domainprime.md
