@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-06
+
+### Changed
+
+- A new install clones Insitu v0.31.2 and Envoy v0.7.1.
+- Brain Forge is pinned at v0.2.12. An update that already has the library recopies that framework.
+
 ## [0.1.3] - 2026-12-02
 
 ### Added
