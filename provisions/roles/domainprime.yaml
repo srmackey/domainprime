@@ -7,7 +7,7 @@ core:
 - identity/nexus
 - methodology/status-contract
 - methodology/step-in
-- methodology/nexus-board
+- methodology/nexus-pack
 - methodology/owner-roots
 - methodology/settle
 - methodology/carry-back

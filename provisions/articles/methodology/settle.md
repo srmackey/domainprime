@@ -8,7 +8,7 @@ tags:
 - methodology
 - settle
 created: '2026-09-07'
-updated: '2026-10-08'
+updated: '2026-12-21'
 ---
 
 # Settle
@@ -22,7 +22,7 @@ Settle reconciles this chair's records against what is true, fixes what it may f
 One run covers, and covers only:
 
 - every settle contract composed into this chair's protocol,
-- any working surface this chair's own constitution names as its state, such as a native todo or focus file, at whatever grain that constitution sets,
+- any working surface this chair's own constitution names as its state, such as a native todo file, at whatever grain that constitution sets,
 - whatever this chair's Forefront points at,
 - carry-backs held by this sitting. Only a sitting that arrived carrying another chair's lens can hold one, which in practice means a nexus sitting that stepped in here. A sitting bound to this chair holds none, because anything it cannot close leaves as a letter instead.
 
@@ -46,7 +46,7 @@ Generic across contracts. The contract says which surface, the test says what to
 | Not this chair's | A line only another chair can close. |
 | Orphan | The entry points at something that no longer exists. |
 
-Which place wins a duplicate belongs to the contract, because that ranking names one system's internal structure. The board is the principal's and a settle run never edits it.
+Which place wins a duplicate belongs to the contract, because that ranking names one system's internal structure. The order of the agenda's tasks is the principal's, and a settle run never changes it.
 
 ## Acting on a finding
 
@@ -65,7 +65,7 @@ Never on a timer, and never because a session opened somewhere else. **A settle 
     * removed stale item x
     * removed stale item y
     * cleared envoy mail
-    * added new inbox item to sitrep
+    * added new inbox item to status
 
 Settled work, reported. Not a diff to approve. Anything that failed the gate and could not be promoted goes below that block, as the only part wanting the principal.
 

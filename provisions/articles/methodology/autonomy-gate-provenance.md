@@ -8,7 +8,7 @@ tags:
 - methodology
 - autonomy-gate
 created: '2026-09-07'
-updated: '2026-09-07'
+updated: '2026-12-21'
 ---
 
 # Autonomy gate: provenance
@@ -20,7 +20,7 @@ gate opens on provenance.
 > says is recoverable from somewhere else. Ask only when the entry is the only copy.
 
 **Counts as another copy:** a commit, tag, or release; a landed spec or plan paper;
-an archived inbox letter and its `_log.md` row; a published sitrep; the file the line
+an archived inbox letter and its `_log.md` row; the file the line
 points at; a library page.
 
 **Does not count:** an intention that was never written anywhere else; a decision
@@ -42,8 +42,8 @@ Promotion moves content to the home it should have had. It does not open a secon
 ledger: once the durable copy exists, what stays behind is a pointer or nothing.
 
 **Where it applies.** Any record this chair keeps: the sections of its state file,
-its published sitrep, its mail, its inbox, the state on its papers. Not the board,
-which is the principal's and is never settled by an agent.
+its mail, its inbox, the state on its papers. Not the order
+of the agenda's tasks, which is the principal's and is never settled by an agent.
 
 The gate is about permission to act, not about scope. It never widens what this chair
 may touch, and a destructive, outward-facing, or sensitive-chair check that fires

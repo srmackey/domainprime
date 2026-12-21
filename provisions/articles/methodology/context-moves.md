@@ -7,7 +7,7 @@ description: Make, retain, surface, or discard context for a purpose and a place
 tags:
 - methodology
 created: '2026-09-23'
-updated: '2026-09-23'
+updated: '2026-12-21'
 ---
 
 # Context moves
@@ -25,7 +25,7 @@ Where a system has named levels, those levels are the scale. Record them in one 
 
 Relation to `methodology/canonical-home`: retaining means one home.
 
-Relation to `methodology/nexus-board`: that article is the ranked week and the session-start pack. This one is lifetime and attention. The weekly pack walks whatever levels exist. It does not replace the board.
+Relation to `methodology/nexus-pack`: that article is what a nexus shows on request, and the weekly review of the agenda. This one is lifetime and attention. The weekly pack walks whatever levels exist. It does not set the principal's priorities.
 
 **Executable.** Skill `weekly-pack`, on a chair that maps it. The skill is the reconcile pass. A chair without the skill still uses the four moves.
 

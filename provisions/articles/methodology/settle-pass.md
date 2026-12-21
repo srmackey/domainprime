@@ -7,7 +7,7 @@ tags:
 - methodology
 - settle
 created: '2026-10-08'
-updated: '2026-11-20'
+updated: '2026-12-21'
 ---
 
 # Settle pass
@@ -38,6 +38,6 @@ After the session-start pack, search this workspace for `settle-wait`. That sear
 
 Relation to `methodology/settle`: that article is one chair. This one is the named walk.
 
-Relation to `methodology/nexus-board`: the pack is on request. This file waits the way a session brief waits.
+Relation to `methodology/nexus-pack`: the pack is on request. This file waits the way a session brief waits.
 
 Reason: the residue has to outlive the sitting that found it, and it has to leave when the question is gone. A mail note clears when it is seen. A session brief is a different file. One report that is replaced or removed is the record.

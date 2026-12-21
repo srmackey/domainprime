@@ -9,7 +9,7 @@ tags:
 - methodology
 - inbox
 created: '2026-09-18'
-updated: '2026-10-05'
+updated: '2026-12-21'
 ---
 
 # Post office
@@ -20,7 +20,7 @@ The library is the node named by `library:` in `nexus.md`. Start at this nexus a
 
 ## Session start
 
-After the nexus constitution is loaded, session start is `methodology/nexus-board`. Do not walk every node to rewrite STATUS. Do not settle a node from this chair.
+After the nexus constitution is loaded, session start is `methodology/nexus-pack`. Do not walk every node to rewrite its status. Do not settle a node from this chair.
 
 ## Write permissions
 
@@ -31,7 +31,7 @@ library      -->  <nexus>/inbox/         delivery-request (when no live nexus ca
 nexus        -->  <library>/raw/         catalog hand, written as a capture
 nexus        -->  <library>/inbox/       deliver (the library's own mail, like any node)
 nexus        -->  <node>/inbox/          deliver
-nexus        -->  nexus internals        doctrine, routing, nexus STATUS
+nexus        -->  nexus internals        doctrine, routing, nexus status
 ```
 
 Row two is the only path a chair writes into a sibling, and it is not an exception to the inbox rule: `raw/` is the library's drop zone, not an inbox. `methodology/vault-drop` governs the sending half and applies only where the destination is already the library. A privacy-sensitive chair holds `methodology/vault-drop-discreet` instead and writes its own capture once the user confirms in that chair. It does not pass through here.

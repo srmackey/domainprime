@@ -1,7 +1,7 @@
 id: domainprime
 name: Domain Prime
 kind: capability
-version: 0.1.4
+version: 0.2.0
 articles:
   - id: identity/domainprime
     path: provisions/articles/identity/domainprime.md
@@ -13,8 +13,8 @@ articles:
     path: provisions/articles/methodology/status-contract.md
   - id: methodology/step-in
     path: provisions/articles/methodology/step-in.md
-  - id: methodology/nexus-board
-    path: provisions/articles/methodology/nexus-board.md
+  - id: methodology/nexus-pack
+    path: provisions/articles/methodology/nexus-pack.md
   - id: methodology/owner-roots
     path: provisions/articles/methodology/owner-roots.md
   - id: methodology/settle
@@ -33,8 +33,6 @@ articles:
     path: provisions/articles/methodology/tree-setup.md
   - id: methodology/node-inbox
     path: provisions/articles/methodology/node-inbox.md
-  - id: methodology/board-subscriber
-    path: provisions/articles/methodology/board-subscriber.md
   - id: methodology/principal-charter
     path: provisions/articles/methodology/principal-charter.md
   - id: methodology/autonomy-gate-provenance
