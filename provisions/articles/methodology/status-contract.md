@@ -14,7 +14,7 @@ updated: '2026-12-21'
 
 # Status contract
 
-Every active chair carries one status record: the uniform "where am I / what's next" surface. It lives in the status store, and `methodology/envoy-status` is the door. There is no local file beside it. A `guarded` chair is the exception: its full record stays in its own folder, and `methodology/envoy-status-discreet` says what the store may hold.
+Every active chair carries one status record: the uniform "where am I / what's next" surface. It lives in the status store, and `methodology/envoy-status` is the door. There is no local file beside it. The exception is a thin chair: one that is `guarded`, or whose constitution says its status in Envoy stays thin. Its full record stays in its own `_status/STATUS.md`, and `methodology/envoy-status-discreet` or that constitution says what the store may hold.
 
 | Section | Holds |
 |---|---|
@@ -35,11 +35,11 @@ Every active chair carries one status record: the uniform "where am I / what's n
 - **Status summarizes, it doesn't own.** Projects with richer internal state keep that state. Status is the digest and points inward.
 - A chair with no status record gets one on first meaningful touch.
 - **Absolute dates only.** Write `2026-08-08`, never "today".
-- **A leftover status file.** A `STATUS.md` at a chair's root or under `_status/`, on a chair that is not guarded, was written by a session running an older protocol. Do not assume the newer one wins. Bring over what only the file says, then remove it.
+- **A leftover status file.** A `STATUS.md` at a chair's root or under `_status/`, on a chair that is not thin, was written by a session running an older protocol. Do not assume the newer one wins. Bring over what only the file says, then remove it.
 
 ## Settle contract
 
-**Tier: digest.** Status summarises sources, so it settles after them. On a guarded chair, the thin copy in the store settles after the local record.
+**Tier: digest.** Status summarises sources, so it settles after them. On a thin chair, the copy in the store settles after the local record.
 
 **Surface:** the four sections read together, plus whatever Forefront points at. Reading them one at a time is what lets the same item sit in two of them unnoticed.
 
