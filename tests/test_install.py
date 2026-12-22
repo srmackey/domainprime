@@ -414,6 +414,20 @@ class InstallTests(unittest.TestCase):
         self.assertEqual(registry.count("library:"), 1)
         self.assertEqual(registry.count("\n| vault |"), 1)
 
+    def test_library_row_fits_a_registry_with_the_always_on_column(self):
+        top = self.tmp / "garden"
+        self._install(top)
+        path = top / "nexus.md"
+        path.write_text(
+            path.read_text(encoding="utf-8")
+            .replace("| Sensitive |", "| Sensitive | Always-on |")
+            .replace("|---|\n", "|---|---|\n"),
+            encoding="utf-8",
+        )
+        self._install(top, update=True, brain_forge=True)
+        registry = path.read_text(encoding="utf-8")
+        self.assertIn("| vault | vault/ | node | active | no | no |  |  |\n", registry)
+
     def _theme(self):
         return install.parse_manifest(
             (ROOT / "provisions" / "theme" / "pack.yaml").read_text(encoding="utf-8")
@@ -457,7 +471,7 @@ class InstallTests(unittest.TestCase):
         self.assertIn("_brain-forge/", (vault / ".graphifyignore").read_text(encoding="utf-8"))
         registry = (top / "nexus.md").read_text(encoding="utf-8")
         self.assertIn("library: vault\n", registry)
-        self.assertIn("| vault | vault/ | node | active | no | no |  |  |", registry)
+        self.assertIn("| vault | vault/ | node | active | no |  |  |\n", registry)
         self.assertIn("Kind: node.", (vault / "AGENTS.md").read_text(encoding="utf-8"))
         lock = install.parse_lock(
             (top / "shelf" / "library" / "lock.yaml").read_text(encoding="utf-8")

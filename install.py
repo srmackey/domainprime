@@ -41,7 +41,7 @@ REQUIRED_GLOBAL = (
 ROLE_LISTS = ("core", "on_demand", "skills")
 PINS = (
     {"name": "insitu", "repo": "https://github.com/srmackey/insitu", "tag": "v0.31.2"},
-    {"name": "envoy", "repo": "https://github.com/srmackey/envoy", "tag": "v0.7.1"},
+    {"name": "envoy", "repo": "https://github.com/srmackey/envoy", "tag": "v0.8.0"},
     {
         "name": "context-forge",
         "repo": "https://github.com/srmackey/context-forge",
@@ -460,7 +460,15 @@ OWNER_FRAMEWORK = (
     "skills/forge-synthesis-engine/tweaks-log.md",
 )
 SEEDED_PRIMERS = ("distill.md", "_system.md", "_me.md")
-LIBRARY_ROW = "| vault | vault/ | node | active | no | no |  |  |"
+LIBRARY_CELLS = {
+    "node": "vault",
+    "path": "vault/",
+    "kind": "node",
+    "status": "active",
+    "sensitive": "no",
+    # Registries written before 0.2.0 still have this column.
+    "always-on": "no",
+}
 
 
 def _install_vault(checkout: Path, vault: Path) -> None:
@@ -577,6 +585,13 @@ def _copy_if_absent(src: Path, dest: Path) -> None:
     shutil.copy2(src, dest)
 
 
+def _library_row(header: str) -> str:
+    """The library's row, in the order of the columns this registry has."""
+    names = [cell.strip().lower() for cell in header.strip().strip("|").split("|")]
+    cells = [LIBRARY_CELLS.get(name, "") for name in names]
+    return "|" + "|".join(f" {cell} " for cell in cells) + "|"
+
+
 def _ensure_library(top: Path) -> None:
     path = top / "nexus.md"
     lines = path.read_text(encoding="utf-8").splitlines()
@@ -596,12 +611,12 @@ def _ensure_library(top: Path) -> None:
         lines = out
     if not any(line.startswith("| vault |") for line in lines):
         sep = next((i for i, line in enumerate(lines) if line.startswith("|---")), None)
-        if sep is None:
+        if not sep:
             raise InstallError("The registry has no node table.")
         at = sep + 1
         while at < len(lines) and lines[at].startswith("|"):
             at += 1
-        lines.insert(at, LIBRARY_ROW)
+        lines.insert(at, _library_row(lines[sep - 1]))
     text = "\n".join(lines)
     if not text.endswith("\n"):
         text += "\n"

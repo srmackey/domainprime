@@ -4,5 +4,5 @@ admin: the principal
 
 ## Nodes
 
-| Node | Path | Kind | Status | Sensitive | Always-on | Services | Triggers |
-|---|---|---|---|---|---|---|---|
+| Node | Path | Kind | Status | Sensitive | Services | Triggers |
+|---|---|---|---|---|---|---|

@@ -106,7 +106,7 @@ The refresh replaces the generated pack, roles, articles, and skills, and harves
 | Pin | Repository | Version | When |
 |---|---|---|---|
 | Insitu | https://github.com/srmackey/insitu | v0.31.2 | every install |
-| Envoy | https://github.com/srmackey/envoy | v0.7.1 | every install |
+| Envoy | https://github.com/srmackey/envoy | v0.8.0 | every install |
 | Context Forge | https://github.com/srmackey/context-forge | v0.4.0 | every install |
 | Brain Forge | https://github.com/srmackey/brain-forge | v0.2.12 | only when the install includes it |
 
@@ -120,7 +120,7 @@ The `_global` seed is `methodology/principal-charter`, `methodology/autonomy-gat
 
 ## Template
 
-`template/nexus.md` is the empty registry. No nodes, no `library:`, no `focus:`, no sensitivity marks.
+`template/nexus.md` is the empty registry. No nodes, no `library:`, no sensitivity marks.
 
 ## License
 
