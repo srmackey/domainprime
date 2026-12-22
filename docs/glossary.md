@@ -21,8 +21,8 @@ Domain Prime and its engines use a small set of words. Here is each one in plain
 | **protocol** | The composed set of guidance for one chair, written into files your AI client already loads. |
 | **sitting** | One working session. Context Forge keeps a record of each. |
 | **working files** | The current state of a chair's work in Context Forge, replaced in place. |
-| **sitrep** | A short status report a chair publishes through Envoy. |
+| **status** | A chair's one record of where it stands and what's next, kept in Envoy. Also called a sitrep. |
 | **mail note** | A message between chairs, carried by Envoy and passed on by a nexus. |
-| **board** | A nexus's ranked list of priorities, shown on the Envoy dashboard. |
+| **agenda** | One calendar and one task list for the whole tree, kept by Envoy. Any chair that subscribes can post to it, and the order of the tasks is your priorities. |
 | **library** | The Brain Forge vault, when an install includes one. |
 | **raw / wiki** | Brain Forge's two layers: captures as they arrived, and the synthesis your agents maintain. |

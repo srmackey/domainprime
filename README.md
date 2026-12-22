@@ -22,7 +22,7 @@ Domain Prime turns the pile into a tree. Projects are grouped into lines of work
 | **Domain Prime** (this repo) | Where does everything live? | The tree: one top folder, a registry of lines of work and projects, and an install that wires every engine to it. |
 | **[Insitu](https://github.com/srmackey/insitu)** | How should I work here? | Write your instructions once. Every project subscribes to exactly the set it needs. |
 | **[Context Forge](https://github.com/srmackey/context-forge)** | What happened last time? | Every session picks up where the last one left off, in any AI client. |
-| **[Envoy](https://github.com/srmackey/envoy)** | What matters most, and who needs to know? | Projects can't see into each other, so Envoy carries the messages between them and keeps one ranked board of priorities. Step in at the top to see everything that needs you. |
+| **[Envoy](https://github.com/srmackey/envoy)** | What matters most, and who needs to know? | Projects can't see into each other, so Envoy carries the messages between them and keeps one agenda: what's due, and what matters most. Step in at the top to see everything that needs you. |
 | **[Brain Forge](https://github.com/srmackey/brain-forge)** | What do I know? | An optional knowledge vault your agents keep tidy: captured, synthesized, graphed. |
 
 Each engine also runs on its own. Domain Prime is what makes them one system.
@@ -39,7 +39,7 @@ A consultant with two clients and a book in progress. Every name here is made up
 
 **Thursday: change a rule once.** You tighten the code-review guidance in Insitu once. Every project that subscribes to it picks up the change the next time it rematerializes. A project can't quietly rewrite a shared rule from the inside.
 
-**Friday: step in at the top.** Envoy's dashboard shows every chair's health, what needs you, and one ranked priority board for the week. When you step into Book draft from the top, the agent loads that project's constitution and works under its rules, not the top's. A weekly pass reconciles the board and clears the desk, so context doesn't pile up into next week.
+**Friday: step in at the top.** Envoy's dashboard shows every chair's health, what needs you, and one agenda: a calendar and a task list in your order. When you step into Book draft from the top, the agent loads that project's constitution and works under its rules, not the top's. A weekly review walks the agenda with you and clears the desk, so context doesn't pile up into next week.
 
 ## Works with the AI clients you use
 
@@ -49,7 +49,7 @@ Routers for Claude, Cursor, and Grok ship today. The list is open: add a client 
 
 ## Who it's for
 
-- **The consultant.** Several clients, each kept apart, with one board across all of them.
+- **The consultant.** Several clients, each kept apart, with one agenda across all of them.
 - **The multi-repo developer.** Ten repos share a house style; only the backend repos load the API-review skill.
 - **The writer or researcher.** Projects that aren't code at all: a book, a literature review, a household admin folder.
 - **The team of agents.** Several always-on agents, each in its own project, coordinating through mail instead of a shared scratchpad.
@@ -63,7 +63,7 @@ Routers for Claude, Cursor, and Grok ship today. The list is open: add a client 
 - **Any AI client.** Name the clients you use; every project adapts to each one.
 - **Each engine stands alone.** Install the whole tree, or use one engine in one folder.
 
-The system has a small vocabulary: nexus, node, chair, sitting, sitrep. The [glossary](docs/glossary.md) defines each one in plain words.
+The system has a small vocabulary: nexus, node, chair, sitting, agenda. The [glossary](docs/glossary.md) defines each one in plain words.
 
 ## Install
 
