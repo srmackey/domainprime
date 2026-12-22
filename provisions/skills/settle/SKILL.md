@@ -23,7 +23,7 @@ Thin front. The rules are `methodology/settle`, and each surface's definition of
 2. **Order them:** sources, then digests, then publications. Then add the surfaces settle owns directly: anything this chair's constitution names as working state, whatever Forefront points at, and carry-backs held by this sitting.
 3. **Read before fixing.** Walk the surfaces in that order and collect findings across all of a surface's sections together. Fixing as you read hides duplicates, because a duplicate is only visible once both places have been read.
 4. **Gate each finding.** Passes: act. Fails with an obvious durable home: write the second copy first, then act. Fails with no determinable home: leave it and hold it for the report.
-5. **Write.** Settled work only, on this chair's surfaces only. Never the board.
+5. **Write.** Settled work only, on this chair's surfaces only. Never the order of the agenda's tasks.
 6. **Report** in the article's shape, then stop.
 
 ## Stop conditions

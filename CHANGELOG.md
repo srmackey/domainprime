@@ -2,6 +2,20 @@
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-12-21
+
+### Changed
+
+- A chair's status is one record in Envoy's store. The local `_status/STATUS.md` and the publish step are gone, except on a guarded chair, or one whose constitution keeps its Envoy status thin, which keeps its full record in its own folder and a thin one in the store.
+- `methodology/nexus-pack` replaces `methodology/nexus-board`. The pack is chair status, the agenda, and mail, in one read. The weekly review and the `weekly-pack` skill run from the agenda: overdue, coming up, and the order of the tasks.
+- A new install clones Envoy v0.8.0, which these articles need.
+- The empty registry no longer has an Always-on column. An existing registry can keep it; nothing reads it.
+- A spec that spans chairs hands a slice to a chair by writing one line in its Forefront.
+
+### Removed
+
+- The ranked board, `FOCUS.md`, and `methodology/board-subscriber`.
+
 ## [0.1.4] - 2026-12-06
 
 ### Changed

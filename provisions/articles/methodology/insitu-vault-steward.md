@@ -8,7 +8,7 @@ tags:
 - git
 - admin
 created: '2026-09-08'
-updated: '2026-09-08'
+updated: '2026-12-21'
 ---
 
 The Insitu vault is a git repo that no node owns. Every chair writes it through mutating tools, and no node's repo doctrine reaches it: the Insitu vault is a store, not a node, so it has no map, no STATUS, and no sit-down.
@@ -21,7 +21,7 @@ The admin chair stewards it. Which chair that is comes from the Insitu vault's o
 
 **How to follow**
 
-1. **Carry the Insitu vault's line.** When this chair writes its own STATUS, read live `git status --porcelain` in the Insitu vault and record one line under `updated:`:
+1. **Carry the Insitu vault's line.** When this chair writes its own status, read live `git status --porcelain` in the Insitu vault and record it as the last line of Where I left off:
 
    `insitu vault: <branch> · clean|dirty`
 

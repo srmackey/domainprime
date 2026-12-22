@@ -7,7 +7,6 @@ core:
 - methodology/status-contract
 - methodology/owner-roots
 - methodology/settle
-- methodology/board-subscriber
 - methodology/overlay-home
 on_demand: []
 skills:
